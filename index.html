@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>反应速度测试</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>⚡ 反应速度测试</h1>
+    <p class="subtitle">测试你的反应速度 —— 支持鼠标点击 / 空格 / 回车</p>
+
+    <div id="test-box" class="state-idle">
+        <span class="box-main">点击此处开始测试</span>
+        <span class="box-sub"></span>
+        <span class="box-extra"></span>
+    </div>
+
+    <div id="records"></div>
+
+    <div id="result-panel" style="display:none">
+        <h2>📊 测试结果</h2>
+        <div class="avg-label">平均反应时间</div>
+        <div class="avg-time" id="avg-time"></div>
+        <div class="rating" id="rating-badge"></div>
+        <div class="all-records" id="all-records"></div>
+        <button id="restart-btn">🔄 再测一次</button>
+    </div>
+
+    <p class="hint" id="hint">共 5 次测试，取平均值</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
